@@ -48,10 +48,10 @@ Numbers tagged DRAFT were written so the page reads complete; they are proposals
 
 - **needle type and numbing cream practice**  
   `pediatric-blood-draws/index.html:114`
-  > You stay, and you hold. A parent is part of every draw. We explain each step in plain words, or skip the narration entirely, whichever your 
+  > Two phlebotomists and a Buzzy. On Saturday mornings, two phlebotomists trained for children do the draw together. Every child gets a Buzzy, 
 - **needle type and numbing cream practice**  
-  `pediatric-blood-draws/index.html:158`
-  > We don't prescribe it, but if your pediatrician does, apply it as directed before we arrive and we'll time the draw to it.
+  `pediatric-blood-draws/index.html:159`
+  > We don't prescribe it, but if your pediatrician does, apply it as directed before we arrive and we'll time the draw to it. Either way, we br
 
 ## Ellie Q6
 
@@ -81,7 +81,7 @@ Numbers tagged DRAFT were written so the page reads complete; they are proposals
   `index.html:1101`
   > For a fasting draw, book our first slot at 8am, or call about an earlier start. For school-age kids, Saturday mornings (8 to 11am) are the e
 - **Saturday and after-school availability**  
-  `pediatric-blood-draws/index.html:131`
+  `pediatric-blood-draws/index.html:132`
   > Saturday mornings, 8 to 11am, are the easiest fit for school-age kids. Weekday visits run 8am to 3pm, so after-school slots are limited; if 
 
 ## Ellie Q9
@@ -122,13 +122,13 @@ Numbers tagged DRAFT were written so the page reads complete; they are proposals
 ## Ellie Q14
 
 - **minimum age**  
-  `pediatric-blood-draws/index.html:153`
+  `pediatric-blood-draws/index.html:154`
   > Most kids from toddler age up. For infants, call or text first so we can talk through the order.
 
 ## Ellie Q15
 
 - **sibling pricing**  
-  `pediatric-blood-draws/index.html:168`
+  `pediatric-blood-draws/index.html:169`
 
 ## Ellie Q16
 
